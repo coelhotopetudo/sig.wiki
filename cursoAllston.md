@@ -4,6 +4,7 @@
 
 ## PostGIS
 * [shapes brasil](https://github.com/coelhotopetudo/postgis/raw/master/oficina/shapes-brasil.zip)
+* [outros cursos](https://github.com/coelhotopetudo/postgis)
 
 ## GeoServer
 
