@@ -3,6 +3,7 @@
 ## Conceitos
 
 ## PostGIS
+* [shapes brasil](https://github.com/coelhotopetudo/postgis/raw/master/oficina/shapes-brasil.zip)
 
 ## GeoServer
 
