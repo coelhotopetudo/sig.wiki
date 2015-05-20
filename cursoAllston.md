@@ -11,5 +11,10 @@
 * [http://localhost:8080/geoserver/wfs?SERVICE=wfs&VERSION=1.1.0&REQUEST=GetFeature&TYPENAME=topp:states&FEATUREID=states.39](http://localhost:8080/geoserver/wfs?SERVICE=wfs&VERSION=1.1.0&REQUEST=GetFeature&TYPENAME=topp:states&FEATUREID=states.39)
 * para o qgis tirar o version
 
+## maquinas
+67 [pre](http://10.200.26.67:8080/geoserver/web/?wicket:bookmarkablePage=:org.geoserver.web.demo.MapPreviewPage) - 72 [pre](http://10.200.26.72:8080/geoserver/web/?wicket:bookmarkablePage=:org.geoserver.web.demo.MapPreviewPage)
+
+
+
 ## OpenLayers
 * [mapa mental](https://raw.githubusercontent.com/alissoncoelhodemorais/openlayers/master/olfla.mm)
