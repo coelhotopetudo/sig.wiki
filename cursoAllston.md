@@ -15,12 +15,13 @@
 *    http://geoserver.org
 * [Configurando para produção](http://docs.geoserver.org/stable/en/user/production/index.html)
 * [Arquitetura, tunning e casos reais](http://opengeo.org/publications/geoserver-production/)
-
+* [workshop](http://workshops.boundlessgeo.com/geoserver-intro/)
 
 
 ## OpenLayers
 * [palestra no assiste](http://assiste.serpro.gov.br/cisl/openlayers.html)
 * [mapa mental](https://raw.githubusercontent.com/alissoncoelhodemorais/openlayers/master/olfla.mm)
+* [http://workshops.boundlessgeo.com/openlayers-intro/](http://workshops.boundlessgeo.com/openlayers-intro/)
 
 ## maquinas
 67 [pre](http://10.200.26.67:8080/geoserver/web/?wicket:bookmarkablePage=:org.geoserver.web.demo.MapPreviewPage) - 72 [pre](http://10.200.26.72:8080/geoserver/web/?wicket:bookmarkablePage=:org.geoserver.web.demo.MapPreviewPage)
